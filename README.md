@@ -140,7 +140,7 @@ Base Endpoint: `http://localhost:8082/api`
 
 ---
 
-## 🧪 Running Tests
+## 🧪 Running and Tests Case
 
 To run the full backend test suite:
 
