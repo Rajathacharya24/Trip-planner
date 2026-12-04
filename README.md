@@ -5,7 +5,7 @@
 [![Java](https://img.shields.io/badge/Java-17%2B-orange.svg)](https://www.oracle.com/java/)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-**TripPlanner** is a full-stack travel booking and destination exploration web application. It combines a responsive static frontend with a RESTful Spring Boot backend powered by JWT authentication, Flyway database migrations, and clean hexagonal/layered architecture.
+.
 
 ---
 
